@@ -15,8 +15,8 @@ importers:
         specifier: ^1.3.0
         version: 1.3.0
       gunshi:
-        specifier: ^0.37.0
-        version: 0.37.0
+        specifier: ^1.0.0
+        version: 1.0.1
       h3:
         specifier: ^2.0.3
         version: 2.0.3(crossws@0.4.15(srvx@0.11.22))
@@ -3202,8 +3202,8 @@ packages:
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
 
-  gunshi@0.37.0:
-    resolution: {integrity: sha512-QxS12VXGtU4jL5LGYq6xA9DbHycT8pK/Qs+p9Zg1WLaI8+cmBfh0uCc0tfmt6/QwU3PBgm+aBPMkSS9YEwTDkA==}
+  gunshi@1.0.1:
+    resolution: {integrity: sha512-6T4IJIERkkuSDcvNsIAKOzj1KMBzHnFrc1AINUd3dgWb4PP/QbfAIsI12Gcj9WX4SV6QKtBzFy7e6ybE6P+rLQ==}
     engines: {node: '>= 22'}
 
   gzip-size@7.0.0:
@@ -8525,7 +8525,7 @@ snapshots:
 
   graceful-fs@4.2.11: {}
 
-  gunshi@0.37.0: {}
+  gunshi@1.0.1: {}
 
   gzip-size@7.0.0:
     dependencies:
